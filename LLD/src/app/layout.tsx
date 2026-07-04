@@ -27,7 +27,7 @@ export default function RootLayout({
             <Link href={"/reddit-comment"}>Reddit comment</Link>
             <Link href={"/slider"}>Slider</Link>
             <Link href={"/pagination"}>Pagination</Link>
-            PaginationPage
+            <Link href={"/youtube-chat"}>Youtube</Link>
           </div>
         </header>
         <main className="p-5">{children}</main>
