@@ -26,6 +26,9 @@ export default function Home() {
         <div className="pb-3">
           <Link href={"/pagination"}>Pagination</Link>
         </div>
+        <div className="pb-3">
+          <Link href={"/youtube-chat"}>Youtube Chat</Link>
+        </div>
       </div>
     </div>
   );
