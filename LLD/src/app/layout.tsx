@@ -28,6 +28,7 @@ export default function RootLayout({
             <Link href={"/slider"}>Slider</Link>
             <Link href={"/pagination"}>Pagination</Link>
             <Link href={"/youtube-chat"}>Youtube</Link>
+            <Link href={"/search"}>Search</Link>
           </div>
         </header>
         <main className="p-5">{children}</main>
